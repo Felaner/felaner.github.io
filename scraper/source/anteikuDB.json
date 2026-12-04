@@ -1,5 +1,5 @@
 {
-  "version": 13.32,
+  "version": 13.35,
   "data": {
     "pantsMain": {
       "pants11": {
@@ -40909,9 +40909,9 @@
           "en": "Roman's Village"
         },
         "time": {
-          "ru": "25 минут",
-          "pl": "25 minut",
-          "en": "25 minutes"
+          "ru": "5 минут - 10 минут",
+          "pl": "5 minut - 10 minut",
+          "en": "5 minutes - 10 minutes"
         },
         "drop": "\n            <img class=\"other-icon\" data-items=\"item308\" src=\"/raresImg/items2/308.items2.png\">\n            ",
         "otstup": "<br><br><br>"
@@ -42254,6 +42254,11 @@
         "dal": "+",
         "mental": "+",
         "attacks": "+",
+        "time": {
+          "ru": "8 минут - 10 минут",
+          "pl": "8 minut - 10 minut",
+          "en": "8 minutes - 10 minutes"
+        },
         "mapa": {
           "ru": "Трентис, Порт",
           "pl": "Trentis, Port",
@@ -44471,6 +44476,11 @@
         "dal": "+",
         "mental": "+",
         "attacks": "+",
+        "time": {
+          "ru": "8 минут",
+          "pl": "8 minut",
+          "en": "8 minutes"
+        },
         "team": "\n            <img class=\"other-icon\" data-items=\"scoundrelarcher3a\" src=\"/raresImg/mobs2/scoundrel_archer3_a.moblogo2.png\">\n            <img class=\"other-icon\" data-items=\"scoundrelcross1a\" src=\"/raresImg/mobs2/scoundrel_cross1_a.moblogo2.png\">\n            <img class=\"other-icon\" data-items=\"bandit1a\" src=\"/raresImg/mobs2/bandit1_a.moblogo2.png\">\n            <img class=\"other-icon\" data-items=\"bandit2a\" src=\"/raresImg/mobs2/bandit2_a.moblogo2.png\">\n            ",
         "mapa": {
           "ru": "Аларил, Распутье",
@@ -47305,9 +47315,9 @@
         "attacks": "+",
         "otstup1": "<br>",
         "time": {
-          "ru": "15 минут - 19 минут",
-          "pl": "15 minut - 19 minut",
-          "en": "15 minutes - 19 minutes"
+          "ru": "15 минут - 20 минут",
+          "pl": "15 minut - 20 minut",
+          "en": "15 minutes - 20 minutes"
         },
         "mapa": {
           "ru": "Медвежья пещера",
@@ -49713,6 +49723,11 @@
         "mental": "",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "10 минут",
+          "pl": "10 minut",
+          "en": "10 minutes"
+        },
         "mapa": {
           "ru": "Пещеры под Башнями, Пещеры под Топями",
           "pl": "Jaskinie pod Wieżami, Jaskinie pod Mokradłami",
@@ -49812,6 +49827,11 @@
         "mental": "+",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "5 минут - 10 минут",
+          "pl": "5 minut - 10 minut",
+          "en": "5 minutes - 10 minutes"
+        },
         "team": "\n            2x <img class=\"other-icon\" data-items=\"dogs4a\" src=\"/raresImg/mobs2/dogs4_a.moblogo2.png\">\n            ",
         "mapa": {
           "ru": "Трентис",
@@ -50116,9 +50136,9 @@
         "attacks": "+",
         "otstup1": "<br>",
         "time": {
-          "ru": "15 минут - 19 минут",
-          "pl": "15 minut - 19 minut",
-          "en": "15 minutes - 19 minutes"
+          "ru": "20 минут - 30 минут",
+          "pl": "20 minut - 30 minut",
+          "en": "20 minutes - 30 minutes"
         },
         "mapa": {
           "ru": "Лес Орков",
@@ -51240,6 +51260,11 @@
         "mental": "+",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "12 минут",
+          "pl": "12 minut",
+          "en": "12 minutes"
+        },
         "mapa": {
           "ru": "Разбойничий Лес",
           "pl": "Zbójecki las",
@@ -51298,6 +51323,11 @@
         "mental": "+",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "3.5 минут - 4.5 минут",
+          "pl": "3.5 minut - 4.5 minut",
+          "en": "3.5 minutes - 4.5 minutes"
+        },
         "mapa": {
           "ru": "Трясины",
           "pl": "Moczary",
@@ -51748,6 +51778,11 @@
         "mental": "+",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "5 минут",
+          "pl": "5 minut",
+          "en": "5 minutes"
+        },
         "team": "\n            2x <img class=\"other-icon\" data-items=\"hobgoblin1a\" src=\"/raresImg/mobs/rogatii.moblogo.png\">\n            <img class=\"other-icon\" data-items=\"hobgoblin2a\" src=\"/raresImg/mobs/hbmag.moblogo.png\">\n            <img class=\"other-icon\" data-items=\"hobgoblin3a\" src=\"/raresImg/mobs/hbshaman.moblogo.png\">\n            ",
         "mapa": {
           "ru": "Храм (Лес Орков)",
@@ -52463,6 +52498,11 @@
         "mental": "+",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "1 минут",
+          "pl": "1 minut",
+          "en": "1 minutes"
+        },
         "team": "\n            2x <img class=\"other-icon\" data-items=\"spider3a\" src=\"/raresImg/mobs/spider3_a.moblogo.png\" title=\"Лесной паук\">\n            ",
         "mapa": {
           "ru": "Разбойничий Лес",
@@ -52497,6 +52537,11 @@
         "mental": "",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "15 минут",
+          "pl": "15 minut",
+          "en": "15 minutes"
+        },
         "team": "\n                <img class=\"other-icon\" data-items=\"scoundrelArcher1acc\" src=\"/raresImg/mobs/abrakonier.moblogo.png\" title=\"Стражник\">\n                <img class=\"other-icon\" data-items=\"ochronalandaua1a\" src=\"/raresImg/mobs2/ochronalandaua1a.moblogo2.png\" title=\"Стражник Сокровища\">\n            ",
         "mapa": {
           "ru": "Разбойничий Лес, Рыбацкая Деревня, Приселок Трентиса, Болота",
@@ -52670,6 +52715,11 @@
         "mental": "",
         "attacks": "+",
         "otstup1": "<br>",
+        "time": {
+          "ru": "12 минут - 17 минут",
+          "pl": "12 minut - 17 minut",
+          "en": "12 minutes - 17 minutes"
+        },
         "team": "\n            2x <img class=\"other-icon\" data-items=\"crab4a\" src=\"/raresImg/mobs2/crab4a.moblogo2.png\">\n            ",
         "mapa": {
           "ru": "Рыбацкая Деревня",
