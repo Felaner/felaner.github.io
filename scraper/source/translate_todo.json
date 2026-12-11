@@ -20,6 +20,10 @@
 "count": 3
 },
 {
+"pl": "Zakładka",
+"count": 2
+},
+{
 "pl": "Kaptur Widzącego",
 "count": 2
 },
@@ -109,6 +113,166 @@
 },
 {
 "pl": "Obrażenia z umiejętności Druida",
+"count": 1
+},
+{
+"pl": "- to system pozwalający zrzeszać graczy w swego rodzaju grono, celem poprawy ich współpracy w grze. W ramach jednej Gildii można zebrać maksymalnie 26 graczy. Oferują one dodatkowy kanał czatu tekstowego (kanał gildyjny",
+"count": 1
+},
+{
+"pl": ") oraz różnego rodzaju budynki ułatwiające i poprawiające wspólną rozgrywkę. W trakcie gry możemy dołączyć do już istniejącej gildii lub założyć własną. Podgląd znajdującej się już w grze Gildii przez graczy do niej nienależących dostępny jest w panelu \"Ranking\" (górna-prawa zakładka UI gry), z podzakładki \"Top Gildie\". Możemy tam znaleźć istniejącej już gildie, jak i wejść na ich strony (po kliknięciu w nazwę), aby uzyskać o nich więcej informacji.",
+"count": 1
+},
+{
+"pl": "musimy wejść do menu Gildii, wybrać zakładkę Załóż Gildię oraz spełnić następujące wymagania:",
+"count": 1
+},
+{
+"pl": "pozwala zarządzać opisem Gildii, zmieniać jej nazwę oraz sprawdzić Prestiż, Honor, Power gildii, datę założenia oraz nick założyciela. Okno to jest dostępne do wglądu również dla osób spoza Gildii.",
+"count": 1
+},
+{
+"pl": "\"Tablica\"",
+"count": 1
+},
+{
+"pl": "pozwala na dodawanie i edytowanie informacji na wewnętrznej tablicy gildii.",
+"count": 1
+},
+{
+"pl": "pozwala na sprawdzenie, ile pieniędzy i surowców wpłacili poszczególni członkowie Gildii do jej Skarbca w danym okresie.",
+"count": 1
+},
+{
+"pl": "Zaznaczenie okienka przy Podsumowaniu pozwala na sprawdzenie bilansu składek od momentu pierwszego ustalenia składek danemu członkowi Gildii. Znaczniki po lewej stronie pozwalają na uwzględnienie lub ominięcie zwrotów za zużycie ładunków/jedzenia.",
+"count": 1
+},
+{
+"pl": "\"Ładunki\"",
+"count": 1
+},
+{
+"pl": "w oknie",
+"count": 1
+},
+{
+"pl": "\"Budynki\"",
+"count": 1
+},
+{
+"pl": "pozwala na monitorowanie stanu naładowania Wieży Teleportacji i Świątyni Błogosławieństw, naładowanie ich i ustawienie automatycznego ładowania.",
+"count": 1
+},
+{
+"pl": "\"Zużycia\"",
+"count": 1
+},
+{
+"pl": "pozwala natomiast sprawdzić, ile ładunków w Wieży Teleportacji i Świątyni Błogosławieństw oraz Jedzenia dla zwierzaków zużył dany gracz w danym okresie.",
+"count": 1
+},
+{
+"pl": "W zakładce",
+"count": 1
+},
+{
+"pl": "znajdują się informacje o wpłatach do Skarbca Gildii, rozbudowie Budynków, zmianach w Zespole i podatkach za działkę Gildyjną.",
+"count": 1
+},
+{
+"pl": "UWAGA - Po dołączeniu do Gildii nie można dołączyć do innej przez najbliższe 48h.",
+"count": 1
+},
+{
+"pl": "Po pojawieniu się nowych osób kanclerz może wyznaczyć im Rangi, oferujące konkretne uprawnienia. Każda wyższa ranga posiada komplet przywilejów niższych rang i oferuje dodatkowe.. W ramach Gildii dostępnych jest 6 Rang:",
+"count": 1
+},
+{
+"pl": "– ranga karna. Pozwala jedynie na zakup zwojów teleportacji w Wieży i korzystanie z czatu gildyjnego.",
+"count": 1
+},
+{
+"pl": "– ranga przyznawana domyślnie przez system po dołączeniu do Gildii. Pozwala swobodnie korzystać z Wieży Teleportacji i Świątyni Błogosławieństw oraz karmić zwierzaki w Menażerii.",
+"count": 1
+},
+{
+"pl": "– ranga pozwalająca ładować Wieżę Teleportacji i Świątynię Błogosławieństw.",
+"count": 1
+},
+{
+"pl": "– ranga dająca możliwość zmiany rangi członkom Gildii rang I-III, ustalania dostępności boksów w Menażerii, odesłania zwierzaka innemu członkowi Gildii, edytowania tablicy i zarządzania naborem.",
+"count": 1
+},
+{
+"pl": "– ranga z uprawnieniami do wyrzucania graczy z Gildii, ustalania składek i podglądu zużycia efektów, ładunków i jedzenia wśród wszystkich członków Gildii, włączenia autoładowania budynków i rozbudowy budynków Gildyjnych.",
+"count": 1
+},
+{
+"pl": "– ranga automatycznie przypisywana jest osobie zakładającej Gildię. Jedynie Kanclerz ma prawo zmienić nazwę Gildii i przenieść jej działkę.",
+"count": 1
+},
+{
+"pl": "Jeżeli Kanclerz jest nieaktywny od co najmniej 9 miesięcy,",
+"count": 1
+},
+{
+"pl": "automatycznie rozpoczyna się proces przekazania gildii",
+"count": 1
+},
+{
+"pl": ". Jeżeli co najmniej jeden członek Gildii jest aktywny, po 9 miesiącach nieaktywności Kanclerz otrzyma wiadomość email na adres powiązany z kontem w grze. Od tego momentu ma on/ona miesiąc na zalogowanie się do gry, aby zachować rangę, w innym przypadku zostanie ona przekazana członkowi Gildii o najwyższej randze i z najdłuższym stażem w Gildii, jeśli zalogowała się do gry w ciągu ostatniego miesiąca.",
+"count": 1
+},
+{
+"pl": "Jeżeli nikt w gildii nie jest aktywny, po 11 miesiącach nieaktywności otrzymają wiadomość email na adresy powiązane z kontami w grze. Od tego momentu mają miesiąc na zalogowanie się, w przeciwnym razie",
+"count": 1
+},
+{
+"pl": "Gildia zostanie usunięta",
+"count": 1
+},
+{
+"pl": ". Jeśli chociaż jedna osoba w tym okresie zaloguje się do gry (i nie jest to Kanclerz), rozpoczyna się proces przekazania gildii.",
+"count": 1
+},
+{
+"pl": "Power gildii",
+"count": 1
+},
+{
+"pl": "- Jest to dodatkowa wartość określająca siłę gildii, jako sumę maksymalnego powera wszystkich jej członków. Obecnie statystyka ta nie ma żadnego zastosowania wewnątrz gry.",
+"count": 1
+},
+{
+"pl": "Składki ustalają Kanclerz i Stratedzy poprzez stronę Składki. Ustalać można wysokość składki podstawowej, wysokość zwrotu za zużycie oraz okres i dzień rozliczeniowy. Składki mogą być ustalane odgórnie dla wszystkich członków Gildii (wybierając ikonę koła zębatego w prawym górnym rogu), lub każdego z osobna (wybierając ikonę koła zębatego przy portrecie danego członka Gildii).",
+"count": 1
+},
+{
+"pl": "Saldo składek gracza jest liczone automatycznie na podstawie ustalonych stawek i wpłat dokonywanych przez gracza. Składki nie są pobierane automatycznie z majątku członka Gildii, wszystkich wpłat do Skarbca dokonuje on samodzielnie. Wszystkie nadpłaty i niedopłaty są kumulowane i uwzględniane w kolejnych rozliczeniach.",
+"count": 1
+},
+{
+"pl": "Na wysokość składki składają się dwa elementy:",
+"count": 1
+},
+{
+"pl": "Składka podstawowa",
+"count": 1
+},
+{
+"pl": "- opłata niezależna od aktywności danego członka Gildii, jest automatycznie naliczana w dniu rozliczeniowym. Jeśli Kanclerz lub Strateg zmieni jej wysokość, to nowa stawka obowiązuje w bieżącym okresie od ostatniego rozliczenia.",
+"count": 1
+},
+{
+"pl": "Zwrot za zużycie",
+"count": 1
+},
+{
+"pl": "- każdorazowa opłata za zużycie ładunku Świątyni Błogosławieństw lub Wieży Teleportacji, oraz Jedzenia konsumowanego przez zwierzaki. Ta opłata jest naliczana na bieżąco. Jeśli Kanclerz lub Strateg zmieni jej wysokość, nowa stawka obowiązuje od momentu jej wprowadzenia.",
+"count": 1
+},
+{
+"pl": "Alaril (wymagany poziom 25)",
 "count": 1
 },
 {
