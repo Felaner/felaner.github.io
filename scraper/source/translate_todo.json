@@ -16,6 +16,30 @@
 "count": 4
 },
 {
+"pl": "i 900",
+"count": 4
+},
+{
+"pl": "i 1200",
+"count": 4
+},
+{
+"pl": "i 1500",
+"count": 4
+},
+{
+"pl": "i 1800",
+"count": 4
+},
+{
+"pl": "i 2100",
+"count": 4
+},
+{
+"pl": "i 2400",
+"count": 4
+},
+{
 "pl": "Do awansowania Bonusów na",
 "count": 3
 },
@@ -269,6 +293,22 @@
 },
 {
 "pl": "- każdorazowa opłata za zużycie ładunku Świątyni Błogosławieństw lub Wieży Teleportacji, oraz Jedzenia konsumowanego przez zwierzaki. Ta opłata jest naliczana na bieżąco. Jeśli Kanclerz lub Strateg zmieni jej wysokość, nowa stawka obowiązuje od momentu jej wprowadzenia.",
+"count": 1
+},
+{
+"pl": "Od rangi Warowni naliczany jest podatek, który pobierany jest automatycznie raz dziennie o północy ze skarbca gildii. Jego wielkość jest zależna od aktualnej rangi warowni. Jeśli dług gildii przekroczy sumę podatku trzydziestokrotnie,",
+"count": 1
+},
+{
+"pl": "Wysokość czynszu (szt. złota)",
+"count": 1
+},
+{
+"pl": "Koszt resetu czasu oczekiwania na ładowanie",
+"count": 1
+},
+{
+"pl": "Alternatywnym sposobem uzyskania Zwojów jest pobranie ich za platynę. W tej sytuacji platyna pobierana jest z konta gracza, a 10% pobranej platyny trafia do Skarbca Gildii. Zakup zwojów za platynę nie posiada limitu. Koszt zakupu 50 szt. Zwojów wynosi 100 000 szt. złota lub 1 platyny.",
 "count": 1
 },
 {
