@@ -4,6 +4,18 @@
 "count": 7
 },
 {
+"pl": "lub z dodatkiem 500 platyny",
+"count": 7
+},
+{
+"pl": "lub z dodatkiem 700 platyny",
+"count": 7
+},
+{
+"pl": "lub z dodatkiem 1 000 platyny",
+"count": 7
+},
+{
 "pl": "Punkty Akcji:",
 "count": 7
 },
@@ -40,11 +52,39 @@
 "count": 4
 },
 {
+"pl": "lub z dodatkiem 150 platyny",
+"count": 4
+},
+{
+"pl": "lub z dodatkiem 250 platyny",
+"count": 4
+},
+{
+"pl": "lub z dodatkiem 350 platyny",
+"count": 4
+},
+{
 "pl": "Do awansowania Bonusów na",
 "count": 3
 },
 {
+"pl": "lub z dodatkiem 325 platyny",
+"count": 3
+},
+{
+"pl": "lub z dodatkiem 1 400 platyny",
+"count": 3
+},
+{
 "pl": "Zakładka",
+"count": 2
+},
+{
+"pl": "lub z dodatkiem 550 platyny",
+"count": 2
+},
+{
+"pl": "lub z dodatkiem 2 000 platyny",
 "count": 2
 },
 {
@@ -153,6 +193,10 @@
 },
 {
 "pl": "pozwala zarządzać opisem Gildii, zmieniać jej nazwę oraz sprawdzić Prestiż, Honor, Power gildii, datę założenia oraz nick założyciela. Okno to jest dostępne do wglądu również dla osób spoza Gildii.",
+"count": 1
+},
+{
+"pl": "pozwala sprawdzić aktualny stan Gildii, opuścić Gildię, dodać nowego członka Gildii i sprawdzić status online członków. Okno to jest dostępne do wglądu również dla osób spoza Gildii (pozwala tylko na podgląd zespołu Gildii).",
 "count": 1
 },
 {
@@ -268,6 +312,10 @@
 "count": 1
 },
 {
+"pl": "Deski, Kryształy, Żelazo oraz Kamienie potrzebne będą do rozbudowy Budynków i ładowania Wieży Teleportacji oraz Świątyni Błogosławieństw. Jedzenie jest natomiast potrzebne do utrzymywania zwierzaków gildyjnych przy życiu.",
+"count": 1
+},
+{
 "pl": "Składki ustalają Kanclerz i Stratedzy poprzez stronę Składki. Ustalać można wysokość składki podstawowej, wysokość zwrotu za zużycie oraz okres i dzień rozliczeniowy. Składki mogą być ustalane odgórnie dla wszystkich członków Gildii (wybierając ikonę koła zębatego w prawym górnym rogu), lub każdego z osobna (wybierając ikonę koła zębatego przy portrecie danego członka Gildii).",
 "count": 1
 },
@@ -304,7 +352,43 @@
 "count": 1
 },
 {
+"pl": "lub z dodatkiem 850 platyny",
+"count": 1
+},
+{
+"pl": "lub z dodatkiem 1 200 platyny",
+"count": 1
+},
+{
+"pl": "lub z dodatkiem 1 750 platyny",
+"count": 1
+},
+{
+"pl": "lub z dodatkiem 2 500 platyny",
+"count": 1
+},
+{
+"pl": "lub z dodatkiem 3 500 platyny",
+"count": 1
+},
+{
 "pl": "Koszt resetu czasu oczekiwania na ładowanie",
+"count": 1
+},
+{
+"pl": "Każde zaczerpnięcie wzmocnienia pobiera ładunek. Gdy ich liczba spadnie do zera nie będzie można skorzystać z Świątyni do czasu uzupełnienia w niej ładunków. Ładowanie za możliwe jest co 24h, ale opłata w platynie resetuje czas odnowienia do następnego ładowania. Surowce do ładowania pobierane są ze Skarbca Gildii. W oknie Budynki - Ładunki za pomocą funkcji Otrzymuj powiadomienia można otrzymywać powiadomienia o niskim stanie ładunków w Świątyni.",
+"count": 1
+},
+{
+"pl": "Jednocześnie na postaci gracza mogą znajdować się maksymalnie trzy wzmocnienia. Nie ma możliwości wzięcia tego samego wzmocnienia, jeśli jego pozostały czas trwania wynosi co najmniej 95% całego czasuCzas trwania wzmocnień uzależniony jest od rangi Świątyni. Ich siła jest uzależniona od poziomu naszej postaci. Jej wartość obliczamy obliczamy mnożąc",
+"count": 1
+},
+{
+"pl": "Dostępne wzmocnienia",
+"count": 1
+},
+{
+"pl": ". Uzyskać je możemy głównie poprzez pobranie z portalu w naszej Wieży. Możliwe jest to jeden raz na każde doładowanie portalu. Portal ładujemy z wykorzystaniem Złota, Desek i Kryształów. Ponowne ładowanie portalu możliwe jest po upływie 24h od poprzedniego ładowania, lub do momentu zresetowania czasu oczekiwania za platynę. W oknie Budynki - Ładunki za pomocą funkcji Otrzymuj powiadomienia można otrzymywać powiadomienia o niskim stanie ładunków w Wieży.Ilość możliwych do pobrania zwojów jest równa ilości ładunków otrzymywanych podczas ładowania portalu.",
 "count": 1
 },
 {
@@ -313,6 +397,38 @@
 },
 {
 "pl": "Alaril (wymagany poziom 25)",
+"count": 1
+},
+{
+"pl": ". Im wyższy poziom Menażerii tym większa ilość zwierzaków danego poziomu może się w nich znajdować oraz tym mocniejsze zwierzaki można zakupić.",
+"count": 1
+},
+{
+"pl": "Koszt budowy Menażerii",
+"count": 1
+},
+{
+"pl": "lub z dodatkiem 4 000 platyny",
+"count": 1
+},
+{
+"pl": "przez gildię. Wraz z wzrostem poziomu tego budynku zwiększa się liczba pozyskiwanego surowca w ciągu godziny. Fabryka kryształów przestaje produkować Kryształy, jeśli jest ich w Skarbcu co najmniej 100 000..",
+"count": 1
+},
+{
+"pl": "przez gildię. Wraz z wzrostem poziomu tego budynku zwiększa się liczba pozyskiwanego surowca w ciągu godziny. Metalurg przestaje produkować Żelazo, jeśli jest go w Skarbcu co najmniej 100 000..",
+"count": 1
+},
+{
+"pl": "35 Żelazana godzinę.",
+"count": 1
+},
+{
+"pl": "przez gildię. Wraz z wzrostem poziomu tego budynku zwiększa się liczba pozyskiwanego surowca w ciągu godziny. Tartak przestaje produkować Deski, jeśli jest ich w Skarbcu co najmniej 100 000..",
+"count": 1
+},
+{
+"pl": ". Kamieniarz przestaje produkować Kamienie, jeśli jest ich w Skarbcu co najmniej 100 000.",
 "count": 1
 },
 {
