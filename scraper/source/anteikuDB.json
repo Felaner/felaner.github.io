@@ -1,5 +1,5 @@
 {
-  "version": 13.35,
+  "version": 13.37,
   "data": {
     "pantsMain": {
       "pants11": {
@@ -48363,7 +48363,7 @@
         "titleEN": "Fallen Lord",
         "lvl": 53,
         "powerG": {
-          "n": 1018
+          "n": 1093
         },
         "arenaAsp": "Solnai",
         "hpp": 2000,
@@ -48710,7 +48710,7 @@
         "titleEN": "Gatekeeper",
         "lvl": 50,
         "powerG": {
-          "n": 952
+          "n": 1028
         },
         "arenaAsp": "Solnai",
         "hpp": 2500,
@@ -48736,7 +48736,7 @@
         "titleEN": "Gatekeeper",
         "lvl": 50,
         "powerG": {
-          "n": 952
+          "n": 1028
         },
         "arenaAsp": "Solnai",
         "hpp": 2500,
@@ -48762,7 +48762,7 @@
         "titleEN": "Gatekeeper",
         "lvl": 50,
         "powerG": {
-          "n": 952
+          "n": 1028
         },
         "arenaAsp": "Solnai",
         "hpp": 2500,
@@ -49555,7 +49555,7 @@
         "titleEN": "Cursed Crossbowman",
         "lvl": 42,
         "powerG": {
-          "n": 645
+          "n": 731
         },
         "arenaAsp": "Solnai",
         "hpp": 600,
@@ -49607,7 +49607,7 @@
         "titleEN": "Cursed Knight",
         "lvl": 42,
         "powerG": {
-          "n": 752
+          "n": 831
         },
         "arenaAsp": "Solnai",
         "hpp": 700,
@@ -49633,7 +49633,7 @@
         "titleEN": "Cursed Guard",
         "lvl": 52,
         "powerG": {
-          "n": 1059
+          "n": 1131
         },
         "arenaAsp": "Solnai",
         "hpp": 2400,
@@ -52499,9 +52499,9 @@
         "attacks": "+",
         "otstup1": "<br>",
         "time": {
-          "ru": "1 минут",
-          "pl": "1 minut",
-          "en": "1 minutes"
+          "ru": "1 минута",
+          "pl": "1 minuta",
+          "en": "1 minute"
         },
         "team": "\n            2x <img class=\"other-icon\" data-items=\"spider3a\" src=\"/raresImg/mobs/spider3_a.moblogo.png\" title=\"Лесной паук\">\n            ",
         "mapa": {
@@ -80614,9 +80614,9 @@
         },
         "nSlvl": 65,
         "powerG": {
-          "e": 1517,
-          "n": 2368,
-          "h": 4592
+          "e": 1488,
+          "n": 2284,
+          "h": 4452
         },
         "arenaAsp": "Solnai",
         "hp": {
@@ -80726,9 +80726,9 @@
         },
         "nSlvl": 65,
         "powerG": {
-          "e": 1558,
-          "n": 2459,
-          "h": 4804
+          "e": 1526,
+          "n": 2378,
+          "h": 4678
         },
         "arenaAsp": "Solnai",
         "hp": {
@@ -80837,9 +80837,9 @@
         },
         "nSlvl": 65,
         "powerG": {
-          "e": 1737,
-          "n": 2678,
-          "h": 5125
+          "e": 1705,
+          "n": 2597,
+          "h": 5002
         },
         "arenaAsp": "Solnai",
         "hp": {
@@ -80948,8 +80948,8 @@
         },
         "nSlvl": 50,
         "powerG": {
-          "e": 628,
-          "n": 1082,
+          "e": 730,
+          "n": 1187,
           "h": 2776
         },
         "arenaAsp": "Gherudu",
@@ -81307,8 +81307,8 @@
         },
         "nSlvl": 60,
         "powerG": {
-          "e": 1411,
-          "n": 3134,
+          "e": 1537,
+          "n": 3232,
           "h": 4141
         },
         "arenaAsp": "Gherudu",
@@ -81437,8 +81437,8 @@
         },
         "nSlvl": 65,
         "powerG": {
-          "e": 1734,
-          "n": 2829,
+          "e": 1861,
+          "n": 2931,
           "h": 5023
         },
         "arenaAsp": "Gherudu",

@@ -64,6 +64,14 @@
 "count": 4
 },
 {
+"pl": "3 + Moc/300",
+"count": 4
+},
+{
+"pl": "4 + Moc/300",
+"count": 4
+},
+{
 "pl": "Do awansowania Bonusów na",
 "count": 3
 },
@@ -76,6 +84,22 @@
 "count": 3
 },
 {
+"pl": "5 + Moc/300",
+"count": 3
+},
+{
+"pl": "6 + Moc/300",
+"count": 3
+},
+{
+"pl": "7 + Moc/300",
+"count": 3
+},
+{
+"pl": "8 + Moc/300",
+"count": 3
+},
+{
 "pl": "Zakładka",
 "count": 2
 },
@@ -85,6 +109,38 @@
 },
 {
 "pl": "lub z dodatkiem 2 000 platyny",
+"count": 2
+},
+{
+"pl": "6% + 2*Moc/100 000",
+"count": 2
+},
+{
+"pl": "7% + 2*Moc/100 000",
+"count": 2
+},
+{
+"pl": "9% + 3*Moc/100 000",
+"count": 2
+},
+{
+"pl": "10% + 3*Moc/100 000",
+"count": 2
+},
+{
+"pl": "12% + 4*Moc/100 000",
+"count": 2
+},
+{
+"pl": "13% + 4*Moc/100 000",
+"count": 2
+},
+{
+"pl": "14% + 4*Moc/100 000",
+"count": 2
+},
+{
+"pl": "nie działają psychomodyfikatory Szansa na trafienie krytyczne i Szansa na podwójny atak.",
 "count": 2
 },
 {
@@ -165,6 +221,118 @@
 },
 {
 "pl": "Wieża teleportacji: 50 x Zwój teleportacji za 1 platyny lub 100 000 złota.",
+"count": 1
+},
+{
+"pl": "Obrażenia fizyczne",
+"count": 1
+},
+{
+"pl": "Obrona mentalna i dystansowa",
+"count": 1
+},
+{
+"pl": "Szansa na unik mentalny +2%",
+"count": 1
+},
+{
+"pl": "Szansa na unik mentalny +4%",
+"count": 1
+},
+{
+"pl": "Szansa na unik mentalny",
+"count": 1
+},
+{
+"pl": "Redukuje poziom",
+"count": 1
+},
+{
+"pl": "negatywnego efektu o",
+"count": 1
+},
+{
+"pl": "7% + 2*Siła/100 000",
+"count": 1
+},
+{
+"pl": "8% + 2*Siła/100 000",
+"count": 1
+},
+{
+"pl": "8% + 3*Siła/100 000",
+"count": 1
+},
+{
+"pl": "9% + 3*Siła/100 000",
+"count": 1
+},
+{
+"pl": "10% + 3*Siła/100 000",
+"count": 1
+},
+{
+"pl": "11% + 3*Siła/100 000",
+"count": 1
+},
+{
+"pl": "11% + 4*Siła/100 000",
+"count": 1
+},
+{
+"pl": "12% + 4*Siła/100 000",
+"count": 1
+},
+{
+"pl": "13% + 4*Siła/100 000",
+"count": 1
+},
+{
+"pl": "14% + 4*Siła/100 000",
+"count": 1
+},
+{
+"pl": "14% + 5*Siła/100 000",
+"count": 1
+},
+{
+"pl": "15% + 5*Siła/100 000",
+"count": 1
+},
+{
+"pl": "16% + 5*Siła/100 000",
+"count": 1
+},
+{
+"pl": "17% + 5*Siła/100 000",
+"count": 1
+},
+{
+"pl": "17% + 6*Siła/100 000",
+"count": 1
+},
+{
+"pl": "18% + 6*Siła/100 000",
+"count": 1
+},
+{
+"pl": "19% + 6*Siła/100 000",
+"count": 1
+},
+{
+"pl": "20% + 6*Siła/100 000",
+"count": 1
+},
+{
+"pl": "20% + 7*Siła/100 000",
+"count": 1
+},
+{
+"pl": "21% + 7*Siła/100 000",
+"count": 1
+},
+{
+"pl": "22% + 7*Siła/100 000",
 "count": 1
 },
 {
@@ -388,6 +556,30 @@
 "count": 1
 },
 {
+"pl": "Dziesięć lokacji.",
+"count": 1
+},
+{
+"pl": "Dwadzieścia cztery lokacje.",
+"count": 1
+},
+{
+"pl": "Trzydzieści cztery lokacje.",
+"count": 1
+},
+{
+"pl": "Czterdzieści dwie lokacje.",
+"count": 1
+},
+{
+"pl": "Pięćdziesiąt jeden lokacji.",
+"count": 1
+},
+{
+"pl": "Pięćdziesiąt trzy lokacje.",
+"count": 1
+},
+{
 "pl": ". Uzyskać je możemy głównie poprzez pobranie z portalu w naszej Wieży. Możliwe jest to jeden raz na każde doładowanie portalu. Portal ładujemy z wykorzystaniem Złota, Desek i Kryształów. Ponowne ładowanie portalu możliwe jest po upływie 24h od poprzedniego ładowania, lub do momentu zresetowania czasu oczekiwania za platynę. W oknie Budynki - Ładunki za pomocą funkcji Otrzymuj powiadomienia można otrzymywać powiadomienia o niskim stanie ładunków w Wieży.Ilość możliwych do pobrania zwojów jest równa ilości ładunków otrzymywanych podczas ładowania portalu.",
 "count": 1
 },
@@ -396,7 +588,231 @@
 "count": 1
 },
 {
-"pl": "Alaril (wymagany poziom 25)",
+"pl": "Dostępne lokacje w Wieży Teleportacji",
+"count": 1
+},
+{
+"pl": "Lokacja",
+"count": 1
+},
+{
+"pl": "Wym. poziom Wieży",
+"count": 1
+},
+{
+"pl": "Wym. poziom postaci",
+"count": 1
+},
+{
+"pl": "Trentis - Rynek",
+"count": 1
+},
+{
+"pl": "Jaskinia Południowa - Wejście do Herszta",
+"count": 1
+},
+{
+"pl": "Przysiółek Trentis - Wzgórza goblinów",
+"count": 1
+},
+{
+"pl": "Wioska rybacka - Wioska",
+"count": 1
+},
+{
+"pl": "Zbójecki Las - Obóz drwali",
+"count": 1
+},
+{
+"pl": "Bagna - Domek Hoberl",
+"count": 1
+},
+{
+"pl": "Pajęcze tunele - Wejście do Krzyżaka",
+"count": 1
+},
+{
+"pl": "Podzamcze - Zgorzelisko",
+"count": 1
+},
+{
+"pl": "Podzamcze - Dziedziniec",
+"count": 1
+},
+{
+"pl": "Wymarła osada - Podwórzec Somnusa",
+"count": 1
+},
+{
+"pl": "Alaril - Karczma",
+"count": 1
+},
+{
+"pl": "Alaril - Obóz wędrowców",
+"count": 1
+},
+{
+"pl": "Alaril - Trakt przed karczmą",
+"count": 1
+},
+{
+"pl": "Alaril - Wejście do Wieży",
+"count": 1
+},
+{
+"pl": "Kawerna - Pomost przy statku Komandora",
+"count": 1
+},
+{
+"pl": "Posesja Landaua - Magazyny",
+"count": 1
+},
+{
+"pl": "Wioska druidów - Dolne wejście do wioski",
+"count": 1
+},
+{
+"pl": "Wioska druidów - Korzenie przed Władcą Marionetek",
+"count": 1
+},
+{
+"pl": "Wioska druidów - Wejście do Laboratorium",
+"count": 1
+},
+{
+"pl": "Wybrzeże - Wejście na statek",
+"count": 1
+},
+{
+"pl": "Wybrzeże - Zejście na plażę",
+"count": 1
+},
+{
+"pl": "Jaskinie pod Mokradłami - Wejście do groty Geomorpha",
+"count": 1
+},
+{
+"pl": "Jaszczurzy cmentarz - Północne przejście",
+"count": 1
+},
+{
+"pl": "Wyspa Tryfkina - Wejście do wieży",
+"count": 1
+},
+{
+"pl": "Las Koldów - Konar",
+"count": 1
+},
+{
+"pl": "Las Koldów - Niedźwiedzi szlak",
+"count": 1
+},
+{
+"pl": "Dolne Kemenak - Portal do Ducha Zamku",
+"count": 1
+},
+{
+"pl": "Góry Koldów - Kemenak",
+"count": 1
+},
+{
+"pl": "Góry Koldów - Robacze jaskinie",
+"count": 1
+},
+{
+"pl": "Góry Koldów - Trakt przed portalem Loży",
+"count": 1
+},
+{
+"pl": "Las Orków - Wejście do Chramu",
+"count": 1
+},
+{
+"pl": "Siedziba Pozostałych",
+"count": 1
+},
+{
+"pl": "Thalia Uniwersytecka - Plac Patronów",
+"count": 1
+},
+{
+"pl": "Thalia Uniwersytecka - Plac Uniwersytecki",
+"count": 1
+},
+{
+"pl": "Garnizon Dmorther - Garnizon",
+"count": 1
+},
+{
+"pl": "Garnizon Dmorther - Masyw przy portalu Loży",
+"count": 1
+},
+{
+"pl": "Płaskowyż - Szczelina Wendigo",
+"count": 1
+},
+{
+"pl": "Płaskowyż - Wejście do studni",
+"count": 1
+},
+{
+"pl": "Pod lodem - Wyjście",
+"count": 1
+},
+{
+"pl": "Podwórzec Harblud - Schody",
+"count": 1
+},
+{
+"pl": "Zamarznięte jezioro - Droga przed wieżą",
+"count": 1
+},
+{
+"pl": "Zamarznięte jezioro - Skała Harpii",
+"count": 1
+},
+{
+"pl": "Pustkowie Hvara - Posterunek",
+"count": 1
+},
+{
+"pl": "Pustkowie Hvara - Wejście do wulkanu",
+"count": 1
+},
+{
+"pl": "Beirn - Beirn",
+"count": 1
+},
+{
+"pl": "Beirn - Portal do Miasta Tarula",
+"count": 1
+},
+{
+"pl": "Beirn - Rusztowanie Jastrzębiora",
+"count": 1
+},
+{
+"pl": "Beirn - Zejście przy portalu Loży",
+"count": 1
+},
+{
+"pl": "Stok - Portal na statek Admirała",
+"count": 1
+},
+{
+"pl": "Stok - Zejście do Starożytnej Hali",
+"count": 1
+},
+{
+"pl": "Stok - Ubocze przy infernie",
+"count": 1
+},
+{
+"pl": "Błonia klasztorne - Most klasztorny",
+"count": 1
+},
+{
+"pl": "Błonia klasztorne - Obozowisko",
 "count": 1
 },
 {
@@ -429,6 +845,54 @@
 },
 {
 "pl": ". Kamieniarz przestaje produkować Kamienie, jeśli jest ich w Skarbcu co najmniej 100 000.",
+"count": 1
+},
+{
+"pl": "Aury rozproszenia",
+"count": 1
+},
+{
+"pl": "jest traktowany jako wartość dodawana do redukcji zapewnianej przez orby Ba'ed, De'ed i Ge'ed.",
+"count": 1
+},
+{
+"pl": "Wychowany wśród płomieni Mag Ognia doskonale wie, jak zapanować nad tym żywiołem i zapewnić jego wsparcie sobie lub sojusznikowi. Ognista sfera redukuje obrażenia otrzymane wręcz, jednocześnie raniąc przeciwnika. Przestaje działać, gdy przyjmie na siebie określoną ilość takich ciosów.",
+"count": 1
+},
+{
+"pl": "Redukcja otrzymywanych obrażeń wręcz",
+"count": 1
+},
+{
+"pl": "5% + Moc/100 000",
+"count": 1
+},
+{
+"pl": "5% + 2*Moc/100 000",
+"count": 1
+},
+{
+"pl": "8% + 2*Moc/100 000",
+"count": 1
+},
+{
+"pl": "8% + 3*Moc/100 000",
+"count": 1
+},
+{
+"pl": "11% + 3*Moc/100 000",
+"count": 1
+},
+{
+"pl": "11% + 4*Moc/100 000",
+"count": 1
+},
+{
+"pl": "15% + 5*Moc/100 000",
+"count": 1
+},
+{
+"pl": "9 + Moc/300",
 "count": 1
 },
 {
@@ -497,6 +961,10 @@
 },
 {
 "pl": "Niebywała zręczność i kontrola nad ciałem umożliwiają Sheedowi unikanie ciosów, nawet do kilku w jednej rundzie. Wymaga to jednak wyjątkowego skupienia podczas całej tury, dlatego też każda kolejna akcja zaczyna go kosztować większą ilość kondycji, a szansa na każdy kolejny Unik jest o 13% mniejsza niż na poprzedni.",
+"count": 1
+},
+{
+"pl": "Zużycie kondycji i many",
 "count": 1
 },
 {
