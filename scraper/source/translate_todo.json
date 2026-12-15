@@ -556,6 +556,26 @@
 "count": 1
 },
 {
+"pl": "Wym. poziom Świątyni",
+"count": 1
+},
+{
+"pl": "Odporność na energię",
+"count": 1
+},
+{
+"pl": "Regeneracja w walce",
+"count": 1
+},
+{
+"pl": "Bonus do złota",
+"count": 1
+},
+{
+"pl": "Bonus do doświadczenia",
+"count": 1
+},
+{
 "pl": "Dziesięć lokacji.",
 "count": 1
 },
@@ -816,7 +836,11 @@
 "count": 1
 },
 {
-"pl": ". Im wyższy poziom Menażerii tym większa ilość zwierzaków danego poziomu może się w nich znajdować oraz tym mocniejsze zwierzaki można zakupić.",
+"pl": "- to budynek, dzięki któremu gracze mogą zakupić i korzystać ze",
+"count": 1
+},
+{
+"pl": ". Im wyższy poziom Menażerii, tym większa ilość zwierzaków danego poziomu może się w nich znajdować oraz tym mocniejsze zwierzaki można zakupić.",
 "count": 1
 },
 {
@@ -833,10 +857,6 @@
 },
 {
 "pl": "przez gildię. Wraz z wzrostem poziomu tego budynku zwiększa się liczba pozyskiwanego surowca w ciągu godziny. Metalurg przestaje produkować Żelazo, jeśli jest go w Skarbcu co najmniej 100 000..",
-"count": 1
-},
-{
-"pl": "35 Żelazana godzinę.",
 "count": 1
 },
 {
