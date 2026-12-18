@@ -219,10 +219,10 @@
        "value": 15.0
       },
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 28,
+       "effect": "HOLM",
+       "id": 27,
        "itemSetId": 13,
-       "value": 15.0
+       "value": 9.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -231,10 +231,10 @@
        "value": 1.0
       },
       {
-       "effect": "HOLM",
-       "id": 27,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 28,
        "itemSetId": 13,
-       "value": 9.0
+       "value": 15.0
       }
      ],
      "customEffects": [
@@ -298,10 +298,10 @@
        "value": 15.0
       },
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 28,
+       "effect": "HOLM",
+       "id": 27,
        "itemSetId": 13,
-       "value": 15.0
+       "value": 9.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -310,10 +310,10 @@
        "value": 1.0
       },
       {
-       "effect": "HOLM",
-       "id": 27,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 28,
        "itemSetId": 13,
-       "value": 9.0
+       "value": 15.0
       }
      ],
      "customEffects": [
@@ -377,10 +377,10 @@
        "value": 15.0
       },
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 28,
+       "effect": "HOLM",
+       "id": 27,
        "itemSetId": 13,
-       "value": 15.0
+       "value": 9.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -389,10 +389,10 @@
        "value": 1.0
       },
       {
-       "effect": "HOLM",
-       "id": 27,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 28,
        "itemSetId": 13,
-       "value": 9.0
+       "value": 15.0
       }
      ],
      "customEffects": [
@@ -456,10 +456,10 @@
        "value": 15.0
       },
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 28,
+       "effect": "HOLM",
+       "id": 27,
        "itemSetId": 13,
-       "value": 15.0
+       "value": 9.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -468,10 +468,10 @@
        "value": 1.0
       },
       {
-       "effect": "HOLM",
-       "id": 27,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 28,
        "itemSetId": 13,
-       "value": 9.0
+       "value": 15.0
       }
      ],
      "customEffects": [
@@ -535,10 +535,10 @@
        "value": 15.0
       },
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 28,
+       "effect": "HOLM",
+       "id": 27,
        "itemSetId": 13,
-       "value": 15.0
+       "value": 9.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -547,10 +547,10 @@
        "value": 1.0
       },
       {
-       "effect": "HOLM",
-       "id": 27,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 28,
        "itemSetId": 13,
-       "value": 9.0
+       "value": 15.0
       }
      ],
      "customEffects": [
@@ -604,10 +604,10 @@
     "value": 15.0
    },
    {
-    "effect": "PHYSICAL_HIT_MODIFIER",
-    "id": 28,
+    "effect": "HOLM",
+    "id": 27,
     "itemSetId": 13,
-    "value": 15.0
+    "value": 9.0
    },
    {
     "effect": "CHEAT_DESTINY",
@@ -616,10 +616,10 @@
     "value": 1.0
    },
    {
-    "effect": "HOLM",
-    "id": 27,
+    "effect": "PHYSICAL_HIT_MODIFIER",
+    "id": 28,
     "itemSetId": 13,
-    "value": 9.0
+    "value": 15.0
    }
   ],
   "customEffects": [
@@ -1772,16 +1772,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_DAMAGE_INCREASE",
-       "id": 11,
-       "itemSetId": 6,
-       "value": 8.0
-      },
-      {
        "effect": "CRIT_CHANCE",
        "id": 10,
        "itemSetId": 6,
        "value": 7.0
+      },
+      {
+       "effect": "PHYSICAL_DAMAGE_INCREASE",
+       "id": 11,
+       "itemSetId": 6,
+       "value": 8.0
       }
      ],
      "customEffects": [
@@ -1833,16 +1833,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_DAMAGE_INCREASE",
-       "id": 11,
-       "itemSetId": 6,
-       "value": 8.0
-      },
-      {
        "effect": "CRIT_CHANCE",
        "id": 10,
        "itemSetId": 6,
        "value": 7.0
+      },
+      {
+       "effect": "PHYSICAL_DAMAGE_INCREASE",
+       "id": 11,
+       "itemSetId": 6,
+       "value": 8.0
       }
      ],
      "customEffects": [
@@ -1894,16 +1894,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_DAMAGE_INCREASE",
-       "id": 11,
-       "itemSetId": 6,
-       "value": 8.0
-      },
-      {
        "effect": "CRIT_CHANCE",
        "id": 10,
        "itemSetId": 6,
        "value": 7.0
+      },
+      {
+       "effect": "PHYSICAL_DAMAGE_INCREASE",
+       "id": 11,
+       "itemSetId": 6,
+       "value": 8.0
       }
      ],
      "customEffects": [
@@ -1955,16 +1955,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_DAMAGE_INCREASE",
-       "id": 11,
-       "itemSetId": 6,
-       "value": 8.0
-      },
-      {
        "effect": "CRIT_CHANCE",
        "id": 10,
        "itemSetId": 6,
        "value": 7.0
+      },
+      {
+       "effect": "PHYSICAL_DAMAGE_INCREASE",
+       "id": 11,
+       "itemSetId": 6,
+       "value": 8.0
       }
      ],
      "customEffects": [
@@ -2006,16 +2006,16 @@
   ],
   "psychoEffects": [
    {
-    "effect": "PHYSICAL_DAMAGE_INCREASE",
-    "id": 11,
-    "itemSetId": 6,
-    "value": 8.0
-   },
-   {
     "effect": "CRIT_CHANCE",
     "id": 10,
     "itemSetId": 6,
     "value": 7.0
+   },
+   {
+    "effect": "PHYSICAL_DAMAGE_INCREASE",
+    "id": 11,
+    "itemSetId": 6,
+    "value": 8.0
    }
   ],
   "customEffects": [
@@ -2326,14 +2326,14 @@
        "value": 8.0
       },
       {
-       "effect": "MANA_REGENERATION",
-       "id": 15,
+       "effect": "STAMINA_REGENERATION",
+       "id": 16,
        "itemSetId": 8,
        "value": 2.0
       },
       {
-       "effect": "STAMINA_REGENERATION",
-       "id": 16,
+       "effect": "MANA_REGENERATION",
+       "id": 15,
        "itemSetId": 8,
        "value": 2.0
       }
@@ -2393,14 +2393,14 @@
        "value": 8.0
       },
       {
-       "effect": "MANA_REGENERATION",
-       "id": 15,
+       "effect": "STAMINA_REGENERATION",
+       "id": 16,
        "itemSetId": 8,
        "value": 2.0
       },
       {
-       "effect": "STAMINA_REGENERATION",
-       "id": 16,
+       "effect": "MANA_REGENERATION",
+       "id": 15,
        "itemSetId": 8,
        "value": 2.0
       }
@@ -2460,14 +2460,14 @@
        "value": 8.0
       },
       {
-       "effect": "MANA_REGENERATION",
-       "id": 15,
+       "effect": "STAMINA_REGENERATION",
+       "id": 16,
        "itemSetId": 8,
        "value": 2.0
       },
       {
-       "effect": "STAMINA_REGENERATION",
-       "id": 16,
+       "effect": "MANA_REGENERATION",
+       "id": 15,
        "itemSetId": 8,
        "value": 2.0
       }
@@ -2527,14 +2527,14 @@
        "value": 8.0
       },
       {
-       "effect": "MANA_REGENERATION",
-       "id": 15,
+       "effect": "STAMINA_REGENERATION",
+       "id": 16,
        "itemSetId": 8,
        "value": 2.0
       },
       {
-       "effect": "STAMINA_REGENERATION",
-       "id": 16,
+       "effect": "MANA_REGENERATION",
+       "id": 15,
        "itemSetId": 8,
        "value": 2.0
       }
@@ -2584,14 +2584,14 @@
     "value": 8.0
    },
    {
-    "effect": "MANA_REGENERATION",
-    "id": 15,
+    "effect": "STAMINA_REGENERATION",
+    "id": 16,
     "itemSetId": 8,
     "value": 2.0
    },
    {
-    "effect": "STAMINA_REGENERATION",
-    "id": 16,
+    "effect": "MANA_REGENERATION",
+    "id": 15,
     "itemSetId": 8,
     "value": 2.0
    }
@@ -2624,16 +2624,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 18,
-       "itemSetId": 9,
-       "value": 10.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 17,
        "itemSetId": 9,
        "value": 6.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 18,
+       "itemSetId": 9,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -2685,16 +2685,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 18,
-       "itemSetId": 9,
-       "value": 10.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 17,
        "itemSetId": 9,
        "value": 6.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 18,
+       "itemSetId": 9,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -2746,16 +2746,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 18,
-       "itemSetId": 9,
-       "value": 10.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 17,
        "itemSetId": 9,
        "value": 6.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 18,
+       "itemSetId": 9,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -2807,16 +2807,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 18,
-       "itemSetId": 9,
-       "value": 10.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 17,
        "itemSetId": 9,
        "value": 6.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 18,
+       "itemSetId": 9,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -2858,16 +2858,16 @@
   ],
   "psychoEffects": [
    {
-    "effect": "MAGICAL_DAMAGE_INCREASE",
-    "id": 18,
-    "itemSetId": 9,
-    "value": 10.0
-   },
-   {
     "effect": "DOUBLE_HIT_CHANCE",
     "id": 17,
     "itemSetId": 9,
     "value": 6.0
+   },
+   {
+    "effect": "MAGICAL_DAMAGE_INCREASE",
+    "id": 18,
+    "itemSetId": 9,
+    "value": 10.0
    }
   ],
   "customEffects": [
@@ -3172,12 +3172,6 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MANA_REGENERATION",
-       "id": 22,
-       "itemSetId": 11,
-       "value": 2.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 21,
        "itemSetId": 11,
@@ -3186,6 +3180,12 @@
       {
        "effect": "STAMINA_REGENERATION",
        "id": 23,
+       "itemSetId": 11,
+       "value": 2.0
+      },
+      {
+       "effect": "MANA_REGENERATION",
+       "id": 22,
        "itemSetId": 11,
        "value": 2.0
       }
@@ -3239,12 +3239,6 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MANA_REGENERATION",
-       "id": 22,
-       "itemSetId": 11,
-       "value": 2.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 21,
        "itemSetId": 11,
@@ -3253,6 +3247,12 @@
       {
        "effect": "STAMINA_REGENERATION",
        "id": 23,
+       "itemSetId": 11,
+       "value": 2.0
+      },
+      {
+       "effect": "MANA_REGENERATION",
+       "id": 22,
        "itemSetId": 11,
        "value": 2.0
       }
@@ -3306,12 +3306,6 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MANA_REGENERATION",
-       "id": 22,
-       "itemSetId": 11,
-       "value": 2.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 21,
        "itemSetId": 11,
@@ -3320,6 +3314,12 @@
       {
        "effect": "STAMINA_REGENERATION",
        "id": 23,
+       "itemSetId": 11,
+       "value": 2.0
+      },
+      {
+       "effect": "MANA_REGENERATION",
+       "id": 22,
        "itemSetId": 11,
        "value": 2.0
       }
@@ -3373,12 +3373,6 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "MANA_REGENERATION",
-       "id": 22,
-       "itemSetId": 11,
-       "value": 2.0
-      },
-      {
        "effect": "DOUBLE_HIT_CHANCE",
        "id": 21,
        "itemSetId": 11,
@@ -3387,6 +3381,12 @@
       {
        "effect": "STAMINA_REGENERATION",
        "id": 23,
+       "itemSetId": 11,
+       "value": 2.0
+      },
+      {
+       "effect": "MANA_REGENERATION",
+       "id": 22,
        "itemSetId": 11,
        "value": 2.0
       }
@@ -3430,12 +3430,6 @@
   ],
   "psychoEffects": [
    {
-    "effect": "MANA_REGENERATION",
-    "id": 22,
-    "itemSetId": 11,
-    "value": 2.0
-   },
-   {
     "effect": "DOUBLE_HIT_CHANCE",
     "id": 21,
     "itemSetId": 11,
@@ -3444,6 +3438,12 @@
    {
     "effect": "STAMINA_REGENERATION",
     "id": 23,
+    "itemSetId": 11,
+    "value": 2.0
+   },
+   {
+    "effect": "MANA_REGENERATION",
+    "id": 22,
     "itemSetId": 11,
     "value": 2.0
    }
@@ -3476,16 +3476,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 24,
-       "itemSetId": 12,
-       "value": 10.0
-      },
-      {
        "effect": "MANA_USAGE",
        "id": 25,
        "itemSetId": 12,
        "value": -8.0
+      },
+      {
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 24,
+       "itemSetId": 12,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -3537,16 +3537,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 24,
-       "itemSetId": 12,
-       "value": 10.0
-      },
-      {
        "effect": "MANA_USAGE",
        "id": 25,
        "itemSetId": 12,
        "value": -8.0
+      },
+      {
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 24,
+       "itemSetId": 12,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -3598,16 +3598,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 24,
-       "itemSetId": 12,
-       "value": 10.0
-      },
-      {
        "effect": "MANA_USAGE",
        "id": 25,
        "itemSetId": 12,
        "value": -8.0
+      },
+      {
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 24,
+       "itemSetId": 12,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -3659,16 +3659,16 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 24,
-       "itemSetId": 12,
-       "value": 10.0
-      },
-      {
        "effect": "MANA_USAGE",
        "id": 25,
        "itemSetId": 12,
        "value": -8.0
+      },
+      {
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 24,
+       "itemSetId": 12,
+       "value": 10.0
       }
      ],
      "customEffects": [
@@ -3710,16 +3710,16 @@
   ],
   "psychoEffects": [
    {
-    "effect": "DOUBLE_HIT_CHANCE",
-    "id": 24,
-    "itemSetId": 12,
-    "value": 10.0
-   },
-   {
     "effect": "MANA_USAGE",
     "id": 25,
     "itemSetId": 12,
     "value": -8.0
+   },
+   {
+    "effect": "DOUBLE_HIT_CHANCE",
+    "id": 24,
+    "itemSetId": 12,
+    "value": 10.0
    }
   ],
   "customEffects": [
@@ -3750,16 +3750,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "FARID",
-       "id": 32,
+       "effect": "CHEAT_DESTINY",
+       "id": 35,
        "itemSetId": 14,
-       "value": 7.0
-      },
-      {
-       "effect": "MANA_REGENERATION",
-       "id": 33,
-       "itemSetId": 14,
-       "value": 2.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_DAMAGE_INCREASE",
@@ -3768,16 +3762,22 @@
        "value": 15.0
       },
       {
+       "effect": "MANA_REGENERATION",
+       "id": 33,
+       "itemSetId": 14,
+       "value": 2.0
+      },
+      {
        "effect": "EXTRA_AP",
        "id": 34,
        "itemSetId": 14,
        "value": 1.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 35,
+       "effect": "FARID",
+       "id": 32,
        "itemSetId": 14,
-       "value": 1.0
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -3829,16 +3829,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "FARID",
-       "id": 32,
+       "effect": "CHEAT_DESTINY",
+       "id": 35,
        "itemSetId": 14,
-       "value": 7.0
-      },
-      {
-       "effect": "MANA_REGENERATION",
-       "id": 33,
-       "itemSetId": 14,
-       "value": 2.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_DAMAGE_INCREASE",
@@ -3847,16 +3841,22 @@
        "value": 15.0
       },
       {
+       "effect": "MANA_REGENERATION",
+       "id": 33,
+       "itemSetId": 14,
+       "value": 2.0
+      },
+      {
        "effect": "EXTRA_AP",
        "id": 34,
        "itemSetId": 14,
        "value": 1.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 35,
+       "effect": "FARID",
+       "id": 32,
        "itemSetId": 14,
-       "value": 1.0
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -3908,16 +3908,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "FARID",
-       "id": 32,
+       "effect": "CHEAT_DESTINY",
+       "id": 35,
        "itemSetId": 14,
-       "value": 7.0
-      },
-      {
-       "effect": "MANA_REGENERATION",
-       "id": 33,
-       "itemSetId": 14,
-       "value": 2.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_DAMAGE_INCREASE",
@@ -3926,16 +3920,22 @@
        "value": 15.0
       },
       {
+       "effect": "MANA_REGENERATION",
+       "id": 33,
+       "itemSetId": 14,
+       "value": 2.0
+      },
+      {
        "effect": "EXTRA_AP",
        "id": 34,
        "itemSetId": 14,
        "value": 1.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 35,
+       "effect": "FARID",
+       "id": 32,
        "itemSetId": 14,
-       "value": 1.0
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -3987,16 +3987,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "FARID",
-       "id": 32,
+       "effect": "CHEAT_DESTINY",
+       "id": 35,
        "itemSetId": 14,
-       "value": 7.0
-      },
-      {
-       "effect": "MANA_REGENERATION",
-       "id": 33,
-       "itemSetId": 14,
-       "value": 2.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_DAMAGE_INCREASE",
@@ -4005,16 +3999,22 @@
        "value": 15.0
       },
       {
+       "effect": "MANA_REGENERATION",
+       "id": 33,
+       "itemSetId": 14,
+       "value": 2.0
+      },
+      {
        "effect": "EXTRA_AP",
        "id": 34,
        "itemSetId": 14,
        "value": 1.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 35,
+       "effect": "FARID",
+       "id": 32,
        "itemSetId": 14,
-       "value": 1.0
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -4066,16 +4066,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "FARID",
-       "id": 32,
+       "effect": "CHEAT_DESTINY",
+       "id": 35,
        "itemSetId": 14,
-       "value": 7.0
-      },
-      {
-       "effect": "MANA_REGENERATION",
-       "id": 33,
-       "itemSetId": 14,
-       "value": 2.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_DAMAGE_INCREASE",
@@ -4084,16 +4078,22 @@
        "value": 15.0
       },
       {
+       "effect": "MANA_REGENERATION",
+       "id": 33,
+       "itemSetId": 14,
+       "value": 2.0
+      },
+      {
        "effect": "EXTRA_AP",
        "id": 34,
        "itemSetId": 14,
        "value": 1.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 35,
+       "effect": "FARID",
+       "id": 32,
        "itemSetId": 14,
-       "value": 1.0
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -4135,16 +4135,10 @@
   ],
   "psychoEffects": [
    {
-    "effect": "FARID",
-    "id": 32,
+    "effect": "CHEAT_DESTINY",
+    "id": 35,
     "itemSetId": 14,
-    "value": 7.0
-   },
-   {
-    "effect": "MANA_REGENERATION",
-    "id": 33,
-    "itemSetId": 14,
-    "value": 2.0
+    "value": 1.0
    },
    {
     "effect": "MAGICAL_DAMAGE_INCREASE",
@@ -4153,16 +4147,22 @@
     "value": 15.0
    },
    {
+    "effect": "MANA_REGENERATION",
+    "id": 33,
+    "itemSetId": 14,
+    "value": 2.0
+   },
+   {
     "effect": "EXTRA_AP",
     "id": 34,
     "itemSetId": 14,
     "value": 1.0
    },
    {
-    "effect": "CHEAT_DESTINY",
-    "id": 35,
+    "effect": "FARID",
+    "id": 32,
     "itemSetId": 14,
-    "value": 1.0
+    "value": 7.0
    }
   ],
   "customEffects": [
@@ -4193,16 +4193,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "RANGE_HIT_MODIFIER",
-       "id": 36,
+       "effect": "CHEAT_DESTINY",
+       "id": 40,
        "itemSetId": 15,
-       "value": 15.0
-      },
-      {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 38,
-       "itemSetId": 15,
-       "value": 5.0
+       "value": 1.0
       },
       {
        "effect": "HOLM",
@@ -4211,10 +4205,16 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 40,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 38,
        "itemSetId": 15,
-       "value": 1.0
+       "value": 5.0
+      },
+      {
+       "effect": "RANGE_HIT_MODIFIER",
+       "id": 36,
+       "itemSetId": 15,
+       "value": 15.0
       },
       {
        "effect": "EXTRA_AP",
@@ -4272,16 +4272,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "RANGE_HIT_MODIFIER",
-       "id": 36,
+       "effect": "CHEAT_DESTINY",
+       "id": 40,
        "itemSetId": 15,
-       "value": 15.0
-      },
-      {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 38,
-       "itemSetId": 15,
-       "value": 5.0
+       "value": 1.0
       },
       {
        "effect": "HOLM",
@@ -4290,10 +4284,16 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 40,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 38,
        "itemSetId": 15,
-       "value": 1.0
+       "value": 5.0
+      },
+      {
+       "effect": "RANGE_HIT_MODIFIER",
+       "id": 36,
+       "itemSetId": 15,
+       "value": 15.0
       },
       {
        "effect": "EXTRA_AP",
@@ -4351,16 +4351,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "RANGE_HIT_MODIFIER",
-       "id": 36,
+       "effect": "CHEAT_DESTINY",
+       "id": 40,
        "itemSetId": 15,
-       "value": 15.0
-      },
-      {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 38,
-       "itemSetId": 15,
-       "value": 5.0
+       "value": 1.0
       },
       {
        "effect": "HOLM",
@@ -4369,10 +4363,16 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 40,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 38,
        "itemSetId": 15,
-       "value": 1.0
+       "value": 5.0
+      },
+      {
+       "effect": "RANGE_HIT_MODIFIER",
+       "id": 36,
+       "itemSetId": 15,
+       "value": 15.0
       },
       {
        "effect": "EXTRA_AP",
@@ -4430,16 +4430,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "RANGE_HIT_MODIFIER",
-       "id": 36,
+       "effect": "CHEAT_DESTINY",
+       "id": 40,
        "itemSetId": 15,
-       "value": 15.0
-      },
-      {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 38,
-       "itemSetId": 15,
-       "value": 5.0
+       "value": 1.0
       },
       {
        "effect": "HOLM",
@@ -4448,10 +4442,16 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 40,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 38,
        "itemSetId": 15,
-       "value": 1.0
+       "value": 5.0
+      },
+      {
+       "effect": "RANGE_HIT_MODIFIER",
+       "id": 36,
+       "itemSetId": 15,
+       "value": 15.0
       },
       {
        "effect": "EXTRA_AP",
@@ -4509,16 +4509,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "RANGE_HIT_MODIFIER",
-       "id": 36,
+       "effect": "CHEAT_DESTINY",
+       "id": 40,
        "itemSetId": 15,
-       "value": 15.0
-      },
-      {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 38,
-       "itemSetId": 15,
-       "value": 5.0
+       "value": 1.0
       },
       {
        "effect": "HOLM",
@@ -4527,10 +4521,16 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 40,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 38,
        "itemSetId": 15,
-       "value": 1.0
+       "value": 5.0
+      },
+      {
+       "effect": "RANGE_HIT_MODIFIER",
+       "id": 36,
+       "itemSetId": 15,
+       "value": 15.0
       },
       {
        "effect": "EXTRA_AP",
@@ -4578,16 +4578,10 @@
   ],
   "psychoEffects": [
    {
-    "effect": "RANGE_HIT_MODIFIER",
-    "id": 36,
+    "effect": "CHEAT_DESTINY",
+    "id": 40,
     "itemSetId": 15,
-    "value": 15.0
-   },
-   {
-    "effect": "DOUBLE_HIT_CHANCE",
-    "id": 38,
-    "itemSetId": 15,
-    "value": 5.0
+    "value": 1.0
    },
    {
     "effect": "HOLM",
@@ -4596,10 +4590,16 @@
     "value": 9.0
    },
    {
-    "effect": "CHEAT_DESTINY",
-    "id": 40,
+    "effect": "DOUBLE_HIT_CHANCE",
+    "id": 38,
     "itemSetId": 15,
-    "value": 1.0
+    "value": 5.0
+   },
+   {
+    "effect": "RANGE_HIT_MODIFIER",
+    "id": 36,
+    "itemSetId": 15,
+    "value": 15.0
    },
    {
     "effect": "EXTRA_AP",
@@ -4648,16 +4648,16 @@
        "value": 7.0
       },
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 41,
-       "itemSetId": 16,
-       "value": 10.0
-      },
-      {
        "effect": "RANGE_HIT_MODIFIER",
        "id": 42,
        "itemSetId": 16,
        "value": 15.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 41,
+       "itemSetId": 16,
+       "value": 10.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -4727,16 +4727,16 @@
        "value": 7.0
       },
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 41,
-       "itemSetId": 16,
-       "value": 10.0
-      },
-      {
        "effect": "RANGE_HIT_MODIFIER",
        "id": 42,
        "itemSetId": 16,
        "value": 15.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 41,
+       "itemSetId": 16,
+       "value": 10.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -4806,16 +4806,16 @@
        "value": 7.0
       },
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 41,
-       "itemSetId": 16,
-       "value": 10.0
-      },
-      {
        "effect": "RANGE_HIT_MODIFIER",
        "id": 42,
        "itemSetId": 16,
        "value": 15.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 41,
+       "itemSetId": 16,
+       "value": 10.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -4885,16 +4885,16 @@
        "value": 7.0
       },
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 41,
-       "itemSetId": 16,
-       "value": 10.0
-      },
-      {
        "effect": "RANGE_HIT_MODIFIER",
        "id": 42,
        "itemSetId": 16,
        "value": 15.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 41,
+       "itemSetId": 16,
+       "value": 10.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -4964,16 +4964,16 @@
        "value": 7.0
       },
       {
-       "effect": "MAGICAL_DAMAGE_INCREASE",
-       "id": 41,
-       "itemSetId": 16,
-       "value": 10.0
-      },
-      {
        "effect": "RANGE_HIT_MODIFIER",
        "id": 42,
        "itemSetId": 16,
        "value": 15.0
+      },
+      {
+       "effect": "MAGICAL_DAMAGE_INCREASE",
+       "id": 41,
+       "itemSetId": 16,
+       "value": 10.0
       },
       {
        "effect": "CHEAT_DESTINY",
@@ -5033,16 +5033,16 @@
     "value": 7.0
    },
    {
-    "effect": "MAGICAL_DAMAGE_INCREASE",
-    "id": 41,
-    "itemSetId": 16,
-    "value": 10.0
-   },
-   {
     "effect": "RANGE_HIT_MODIFIER",
     "id": 42,
     "itemSetId": 16,
     "value": 15.0
+   },
+   {
+    "effect": "MAGICAL_DAMAGE_INCREASE",
+    "id": 41,
+    "itemSetId": 16,
+    "value": 10.0
    },
    {
     "effect": "CHEAT_DESTINY",
@@ -5522,10 +5522,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 52,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 51,
        "itemSetId": 18,
-       "value": 15.0
+       "value": 5.0
       },
       {
        "effect": "HOLM",
@@ -5534,20 +5534,20 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 55,
+       "effect": "EXTRA_AP",
+       "id": 54,
        "itemSetId": 18,
        "value": 1.0
       },
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 51,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 52,
        "itemSetId": 18,
-       "value": 5.0
+       "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 54,
+       "effect": "CHEAT_DESTINY",
+       "id": 55,
        "itemSetId": 18,
        "value": 1.0
       }
@@ -5601,10 +5601,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 52,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 51,
        "itemSetId": 18,
-       "value": 15.0
+       "value": 5.0
       },
       {
        "effect": "HOLM",
@@ -5613,20 +5613,20 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 55,
+       "effect": "EXTRA_AP",
+       "id": 54,
        "itemSetId": 18,
        "value": 1.0
       },
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 51,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 52,
        "itemSetId": 18,
-       "value": 5.0
+       "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 54,
+       "effect": "CHEAT_DESTINY",
+       "id": 55,
        "itemSetId": 18,
        "value": 1.0
       }
@@ -5680,10 +5680,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 52,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 51,
        "itemSetId": 18,
-       "value": 15.0
+       "value": 5.0
       },
       {
        "effect": "HOLM",
@@ -5692,20 +5692,20 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 55,
+       "effect": "EXTRA_AP",
+       "id": 54,
        "itemSetId": 18,
        "value": 1.0
       },
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 51,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 52,
        "itemSetId": 18,
-       "value": 5.0
+       "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 54,
+       "effect": "CHEAT_DESTINY",
+       "id": 55,
        "itemSetId": 18,
        "value": 1.0
       }
@@ -5759,10 +5759,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 52,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 51,
        "itemSetId": 18,
-       "value": 15.0
+       "value": 5.0
       },
       {
        "effect": "HOLM",
@@ -5771,20 +5771,20 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 55,
+       "effect": "EXTRA_AP",
+       "id": 54,
        "itemSetId": 18,
        "value": 1.0
       },
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 51,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 52,
        "itemSetId": 18,
-       "value": 5.0
+       "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 54,
+       "effect": "CHEAT_DESTINY",
+       "id": 55,
        "itemSetId": 18,
        "value": 1.0
       }
@@ -5838,10 +5838,10 @@
      "setLegendaryItems": null,
      "psychoEffects": [
       {
-       "effect": "PHYSICAL_HIT_MODIFIER",
-       "id": 52,
+       "effect": "DOUBLE_HIT_CHANCE",
+       "id": 51,
        "itemSetId": 18,
-       "value": 15.0
+       "value": 5.0
       },
       {
        "effect": "HOLM",
@@ -5850,20 +5850,20 @@
        "value": 9.0
       },
       {
-       "effect": "CHEAT_DESTINY",
-       "id": 55,
+       "effect": "EXTRA_AP",
+       "id": 54,
        "itemSetId": 18,
        "value": 1.0
       },
       {
-       "effect": "DOUBLE_HIT_CHANCE",
-       "id": 51,
+       "effect": "PHYSICAL_HIT_MODIFIER",
+       "id": 52,
        "itemSetId": 18,
-       "value": 5.0
+       "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 54,
+       "effect": "CHEAT_DESTINY",
+       "id": 55,
        "itemSetId": 18,
        "value": 1.0
       }
@@ -5907,10 +5907,10 @@
   ],
   "psychoEffects": [
    {
-    "effect": "PHYSICAL_HIT_MODIFIER",
-    "id": 52,
+    "effect": "DOUBLE_HIT_CHANCE",
+    "id": 51,
     "itemSetId": 18,
-    "value": 15.0
+    "value": 5.0
    },
    {
     "effect": "HOLM",
@@ -5919,20 +5919,20 @@
     "value": 9.0
    },
    {
-    "effect": "CHEAT_DESTINY",
-    "id": 55,
+    "effect": "EXTRA_AP",
+    "id": 54,
     "itemSetId": 18,
     "value": 1.0
    },
    {
-    "effect": "DOUBLE_HIT_CHANCE",
-    "id": 51,
+    "effect": "PHYSICAL_HIT_MODIFIER",
+    "id": 52,
     "itemSetId": 18,
-    "value": 5.0
+    "value": 15.0
    },
    {
-    "effect": "EXTRA_AP",
-    "id": 54,
+    "effect": "CHEAT_DESTINY",
+    "id": 55,
     "itemSetId": 18,
     "value": 1.0
    }
@@ -5971,10 +5971,10 @@
        "value": 5.0
       },
       {
-       "effect": "FARID",
-       "id": 58,
+       "effect": "EXTRA_AP",
+       "id": 59,
        "itemSetId": 19,
-       "value": 7.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_HIT_MODIFIER",
@@ -5983,16 +5983,16 @@
        "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 59,
-       "itemSetId": 19,
-       "value": 1.0
-      },
-      {
        "effect": "CHEAT_DESTINY",
        "id": 60,
        "itemSetId": 19,
        "value": 1.0
+      },
+      {
+       "effect": "FARID",
+       "id": 58,
+       "itemSetId": 19,
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -6050,10 +6050,10 @@
        "value": 5.0
       },
       {
-       "effect": "FARID",
-       "id": 58,
+       "effect": "EXTRA_AP",
+       "id": 59,
        "itemSetId": 19,
-       "value": 7.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_HIT_MODIFIER",
@@ -6062,16 +6062,16 @@
        "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 59,
-       "itemSetId": 19,
-       "value": 1.0
-      },
-      {
        "effect": "CHEAT_DESTINY",
        "id": 60,
        "itemSetId": 19,
        "value": 1.0
+      },
+      {
+       "effect": "FARID",
+       "id": 58,
+       "itemSetId": 19,
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -6129,10 +6129,10 @@
        "value": 5.0
       },
       {
-       "effect": "FARID",
-       "id": 58,
+       "effect": "EXTRA_AP",
+       "id": 59,
        "itemSetId": 19,
-       "value": 7.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_HIT_MODIFIER",
@@ -6141,16 +6141,16 @@
        "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 59,
-       "itemSetId": 19,
-       "value": 1.0
-      },
-      {
        "effect": "CHEAT_DESTINY",
        "id": 60,
        "itemSetId": 19,
        "value": 1.0
+      },
+      {
+       "effect": "FARID",
+       "id": 58,
+       "itemSetId": 19,
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -6208,10 +6208,10 @@
        "value": 5.0
       },
       {
-       "effect": "FARID",
-       "id": 58,
+       "effect": "EXTRA_AP",
+       "id": 59,
        "itemSetId": 19,
-       "value": 7.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_HIT_MODIFIER",
@@ -6220,16 +6220,16 @@
        "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 59,
-       "itemSetId": 19,
-       "value": 1.0
-      },
-      {
        "effect": "CHEAT_DESTINY",
        "id": 60,
        "itemSetId": 19,
        "value": 1.0
+      },
+      {
+       "effect": "FARID",
+       "id": 58,
+       "itemSetId": 19,
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -6287,10 +6287,10 @@
        "value": 5.0
       },
       {
-       "effect": "FARID",
-       "id": 58,
+       "effect": "EXTRA_AP",
+       "id": 59,
        "itemSetId": 19,
-       "value": 7.0
+       "value": 1.0
       },
       {
        "effect": "MAGICAL_HIT_MODIFIER",
@@ -6299,16 +6299,16 @@
        "value": 15.0
       },
       {
-       "effect": "EXTRA_AP",
-       "id": 59,
-       "itemSetId": 19,
-       "value": 1.0
-      },
-      {
        "effect": "CHEAT_DESTINY",
        "id": 60,
        "itemSetId": 19,
        "value": 1.0
+      },
+      {
+       "effect": "FARID",
+       "id": 58,
+       "itemSetId": 19,
+       "value": 7.0
       }
      ],
      "customEffects": [
@@ -6356,10 +6356,10 @@
     "value": 5.0
    },
    {
-    "effect": "FARID",
-    "id": 58,
+    "effect": "EXTRA_AP",
+    "id": 59,
     "itemSetId": 19,
-    "value": 7.0
+    "value": 1.0
    },
    {
     "effect": "MAGICAL_HIT_MODIFIER",
@@ -6368,16 +6368,16 @@
     "value": 15.0
    },
    {
-    "effect": "EXTRA_AP",
-    "id": 59,
-    "itemSetId": 19,
-    "value": 1.0
-   },
-   {
     "effect": "CHEAT_DESTINY",
     "id": 60,
     "itemSetId": 19,
     "value": 1.0
+   },
+   {
+    "effect": "FARID",
+    "id": 58,
+    "itemSetId": 19,
+    "value": 7.0
    }
   ],
   "customEffects": [
