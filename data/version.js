@@ -1,1 +1,1 @@
-window.BR_VERSION = "21eedcd7";
+window.BR_VERSION = "39d8617b";
